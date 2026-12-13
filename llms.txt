@@ -1,0 +1,28 @@
+# Nox Sound
+
+> Nox Sound is an Android music player developed by Hance PDv, combining music streaming, discovery, YouTube Music library sync, and enjoy your favorite music online or locally.
+
+
+
+## App Details
+- **Latest Version**: v2.0.0
+- **Platform**: Android (APK)
+- **Developer**: Hance PDv
+- **License**: GPL-3.0
+
+## Official Links
+- [Official Website](https://hance-pdv.github.io/): Main landing page, features overview, screenshots, and live download stats.
+- [GitHub Repository](https://github.com/Hance-PDv/Nox_sound): Official source repository and issue tracker.
+- [Latest Release & APK Download](https://github.com/Hance-PDv/Nox_sound/releases/latest): Direct access to the latest v2.0.0 Android APK release.
+- [Orion Store Listing](https://rookieenough.github.io/Orion-Data/app/?id=nox-sound): Download and update Nox Sound via Orion Store.
+- [Privacy Policy](https://hance-pdv.github.io/PrivacyPolicy.txt): Application privacy policy and data handling details.
+
+## Core Features
+- **YouTube Music Sync**: Sign in with a YouTube Music account to access and sync favorite songs and library items.
+- **Search**: Look up songs, artists, and albums with fast responses and live query suggestions.
+- **Smart Downloads**: Save favorite tracks for offline listening without an internet connection.
+- **Encrypted Backups**: Export saved tracks and cover art into a single `.noxbak` file in `Music/Nox Sound` with automatic restore detection.
+- **NoxVault Storage**: Protects personal data, preferences, and active sessions in encrypted local storage.
+- **Full Player Layouts**: Switch the now-playing screen between Nox Player and Apple Player layouts.
+- **Background Playback**: Continuous background audio with notification controls, track skipping, and queue management.
+- **Local Playlists**: Play local device audio files, create custom playlists, and manage or delete files in-app.
