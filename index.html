@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nox Sound v2.0.0 - Music Player for Android</title>
+    <title>Nox Sound - Music Player for Android</title>
     <meta name="application-name" content="Nox Sound">
     <meta name="description" content="Download Nox Sound v2.0.0 for Android. Sync with YouTube Music, save tracks for offline listening, back up your library, and customize your player layout.">
     <meta name="keywords" content="Nox Sound, Nox Sound APK, Android Music Player, YouTube Music Client, Offline Music App, Hance PDv">
@@ -429,7 +429,7 @@
             </a>
         </div>
 
-        <div id="versionMeta" class="version-meta">Latest Version: <strong id="metaVersionText">v2.0.0</strong> • Android APK<span id="metaSizeText"></span></div>
+        <div id="versionMeta" class="version-meta">Android APK • v2.0.0</div>
 
         <div class="stats-pill-wrap">
             <div id="downloadsStatsPill" class="stats-pill" aria-live="polite">
@@ -826,13 +826,10 @@
                     downloadBtn.setAttribute('download', state.latest.filename);
                 }
             }
-            const metaVersionText = document.getElementById('metaVersionText');
-            const metaSizeText = document.getElementById('metaSizeText');
-            if (metaVersionText && state.latest.version) {
-                metaVersionText.textContent = state.latest.version;
-            }
-            if (metaSizeText) {
-                metaSizeText.textContent = state.latest.sizeText ? ` (${state.latest.sizeText})` : '';
+            if (versionMeta) {
+                versionMeta.textContent = state.latest.sizeText
+                    ? `Android APK • ${state.latest.version} • ${state.latest.sizeText}`
+                    : `Android APK • ${state.latest.version}`;
             }
         }
     }
