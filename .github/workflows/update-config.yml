@@ -2,8 +2,8 @@ name: Update config.json from Nox_sound
 
 on:
   schedule:
-    - cron: "0 * * * *" # يفحص كل ساعة تلقائياً
-  workflow_dispatch:     # يتيح لك التشغيل اليدوي فور نشر أي تحديث
+    - cron: "0 * * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -39,8 +39,6 @@ jobs:
             version: ((.tag_name // "") | if . == "" then (.name // "") else . end),
             name: (.name // ""),
             body: (.body // ""),
-            html_url: (.html_url // ""),
-            apk_url: ((.assets // []) | map(select(.name | endswith(".apk"))) | .[0].browser_download_url // ""),
             published_at: (.published_at // "")
           }' > config.json
 
