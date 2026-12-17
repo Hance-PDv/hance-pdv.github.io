@@ -1,8 +1,8 @@
 name: Update config.json from Nox_sound
 
 on:
-  schedule:
-    - cron: "0 * * * *"
+  repository_dispatch:
+    types: [nox-release-published]
   workflow_dispatch:
 
 permissions:
