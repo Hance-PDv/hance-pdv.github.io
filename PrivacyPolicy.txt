@@ -1,32 +1,32 @@
-NOX SOUND — PRIVACY POLICY
-Last Updated: December 11, 2026
+Nox Sound — Privacy Policy 
+Last Updated: December 17, 2026
 
-Nox Sound is built on a privacy-first architecture. We believe enjoying your music should never require surrendering your personal data. This Privacy Policy outlines how Nox Sound handles information on your device.
+Nox Sound is built on a privacy-first architecture designed so you can enjoy your music without giving up personal data. This Privacy Policy explains how Nox Sound processes and protects information on your device.
 
-1. ZERO PERSONAL DATA COLLECTION
-Nox Sound does not operate proprietary user accounts or maintain centralized databases of personal information. We do not collect data for tracking, behavioral profiling, advertising, or commercial distribution.
+1. Zero Personal Data Collection
+Nox Sound does not operate proprietary user accounts or maintain external servers or databases containing your personal information. We do not collect data for analytics tracking, behavioral profiling, advertising, or third-party distribution.
 
-2. LOCAL STORAGE & NOXVAULT PROTECTION
-All application data—including playback settings, library indexes, cached media, and session tokens—is stored exclusively on your device. Nox Sound uses NoxVault, its dedicated data management and security layer, to encrypt sensitive local data against unauthorized access while preserving smooth performance.
+2. Local Storage & NoxVault Encryption
+All application data—including playback preferences, library indexes, cached media, and session credentials—is stored locally on your device. Sensitive local data is encrypted through NoxVault, Nox Sound's dedicated data protection layer, to help prevent unauthorized access while keeping playback responsive.
 
-3. YOUTUBE MUSIC AUTHENTICATION
-When you choose to sign in to YouTube Music, authentication is handled strictly through Google's official sign-in interface. Your Google account password is never received, viewed, or stored by the developer. Session credentials remain encrypted locally via NoxVault and are used solely to sync your playlists, liked tracks, and library directly with YouTube Music.
+3. YouTube Music Sign-In & Sync
+If you choose to connect a YouTube Music account, authentication takes place directly through Google's official sign-in flow. Your Google password is never accessed, transmitted to, or stored by the developer. Resulting session tokens are encrypted locally via NoxVault and used solely to sync your playlists, liked songs, and library with YouTube Music.
 
-4. PERMISSIONS & NETWORK REQUESTS
-Nox Sound accesses device capabilities strictly to provide its core playback features:
-• Media & Storage Access: To read local audio files on your device and manage offline music downloads.
-• Internet Access: To stream audio, retrieve real-time synced lyrics, load album artwork, and check for app updates.
+4. Permissions & Network Activity
+Nox Sound requests device access strictly to support core playback functionality:
+• Media & Storage Access: Used to scan and play local audio files on your device and store offline downloads.
+• Internet Access: Used to stream audio, fetch synced lyrics, load cover art, and check for updates.
 
-5. USER CONTROL & DATA SECURITY
-You retain full ownership and control over your local data at all times. Signing out of your YouTube Music account or clearing the application's storage immediately erases your saved session credentials, preferences, and cached files from the device.
+5. User Control & Data Removal
+You remain in full control of your local data at all times. Signing out of YouTube Music or clearing Nox Sound's app data immediately removes stored session credentials, preferences, and cached files from your device.
 
-6. POLICY UPDATES
-This Privacy Policy may be updated periodically to reflect new features or technical improvements in Nox Sound. Any revisions will be posted directly on this page with an updated effective date.
+6. Changes to This Policy
+We may update this Privacy Policy periodically to reflect feature changes, security enhancements, or technical adjustments. Any updates will be published on this page along with a revised effective date.
 
-7. CONTACT INFORMATION
-For any questions or inquiries regarding this Privacy Policy, please reach out to:
+7. Contact
+For questions or requests regarding this Privacy Policy, contact:
 • Developer: Hance-PDv
 • Application: Nox Sound
 • Email: hance16x@gmail.com
 
-Nox Sound — Your privacy, respected by design.
+Nox Sound — Privacy by design.
