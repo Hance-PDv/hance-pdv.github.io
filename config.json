@@ -2,7 +2,5 @@
   "version": "2.0.0",
   "name": "Nox Sound v2.0.0",
   "body": "* NoxVault Security\r\nAdded a new encrypted storage system to keep your personal data, preferences, and active session securely protected.\r\n\r\n* Custom Player\r\nAdded the option to switch between two distinct layouts to match your listening style.\r\n\r\n* Encrypted Backups\r\nAdded support for backing up downloaded songs and cover art into a single .noxbak file inside Music/Nox Sound, with automatic detection for easy restores.\r\n\r\n* Upgraded Search\r\nImproved speed and accuracy for better matches across songs, artists, and albums.\r\n\r\n* Refreshed Interface\r\nUpdated button designs to sleek pill shapes and added playful top bar animations with smoother touch feedback.\r\n\r\n* Local File Deletion\r\nAdded the ability to delete audio files downloaded from external sources directly inside the app.\r\n\r\n* Splash Redesign\r\nRedesigned the launch screen and fixed display conflicts across other screens.\r\n\r\n* General Fixes\r\nApplied general fixes across the entire app.\r\n\r\nImportant Notice:\r\nDue to major structural changes, this version cannot be installed directly over the previous release. Please uninstall your current version of Nox Sound before installing this update. We apologize for the inconvenience.\r\n",
-  "html_url": "https://github.com/Hance-PDv/Nox_sound/releases/tag/2.0.0",
-  "apk_url": "https://github.com/Hance-PDv/Nox_sound/releases/download/2.0.0/Nox_sound_v2.0.0.apk",
   "published_at": "2026-12-11T20:25:52Z"
 }
