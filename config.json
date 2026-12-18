@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "name": "Nox Sound v2.1.0",
-  "body": "* Urgent necessary fixes:\r\n  * Resolved conflicts between online and offline tracks in the player UI.\r\n  * Fixed failure to restore the previous track position after extended pauses.\r\n",
-  "published_at": "2026-12-18T02:30:37Z"
+  "version": "2.1.1",
+  "name": "Nox Sound v2.1.1",
+  "body": "Urgent necessary fixes:\r\n\r\n* Resolved conflicts between online and offline tracks in the player UI.\r\n* Fixed failure to restore the previous track position after extended pauses.\r\n* Various fixes across the app.\r\n\r\nThis the final update.\r\n",
+  "published_at": "2026-12-18T23:45:40Z"
 }
