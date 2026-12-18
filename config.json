@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "name": "Nox Sound v2.1.0",
-  "body": "* Redesigned the Home, Discovery, and Library screens for a sleeker, smoother layout and fluid navigation paired with smarter, more personalized recommendations.... and more\r\n\r\n* Added Mix and Album suggestions to Search\r\n\r\n* Refreshed Mixes and Playlists views with modern interactive bubbles\r\n\r\n* Improved handling of deleted files and long listening sessions\r\n\r\n* Improved the update system so you don't need to leave the app\r\n\r\n* Enhanced functional stability\r\n",
-  "published_at": "2026-12-17T20:47:04Z"
+  "version": "2.1.1",
+  "name": "Nox Sound v2.1.1",
+  "body": "* Urgent necessary fixes:\r\n  * Resolved conflicts between online and offline tracks in the player UI.\r\n  * Fixed failure to restore the previous track position after extended pauses.\r\n",
+  "published_at": "2026-12-18T01:45:30Z"
 }
