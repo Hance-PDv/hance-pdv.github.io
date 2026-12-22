@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
-  "name": "Nox Sound v2.1.1",
-  "body": "* Rebuilt the Settings screen from the ground up with cleaner layout architecture.\r\n* Applied a more cohesive design language across key areas of the app.\r\n* Fixed the Home screen Next button failing to advance to the next track.\r\n* Redesigned and fixed dialogs for clearer hierarchy and interaction.\r\n* Faster, more responsive update checks.\r\n* Enhanced functional stability\r\n",
-  "published_at": "2026-12-22T14:19:50Z"
+  "version": "2.5.0",
+  "name": "Nox Sound v2.5.0",
+  "body": "* Rebuilt the Settings screen from the ground up with cleaner layout architecture.\r\n* Applied a more cohesive design language across key areas of the app.\r\n* Fixed the Home screen Next button failing to advance to the next track.\r\n* Redesigned and fixed dialogs for clearer hierarchy and interaction.\r\n* Faster, more responsive update checks.\r\n* The installation issue affecting some users has been fixed.\r\n* Enhanced functional stability\r\n",
+  "published_at": "2026-12-22T15:42:38Z"
 }
