@@ -1,0 +1,49 @@
+name: Patch JAR to DEX
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_api:
+        description: "Minimum Android API level"
+        required: true
+        default: "21"
+
+jobs:
+  build-dex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Convert classes.patched.jar to classes.dex with d8
+        run: |
+          set -e
+          BUILD_TOOLS_DIR=$(find "$ANDROID_HOME/build-tools" -maxdepth 1 -mindepth 1 | sort -V | tail -n 1)
+          PLATFORM_JAR=$(find "$ANDROID_HOME/platforms" -name "android.jar" | sort -V | tail -n 1)
+
+          test -f classes.patched.jar
+          mkdir -p dex_out
+
+          "$BUILD_TOOLS_DIR/d8" \
+            --release \
+            --min-api "${{ inputs.min_api }}" \
+            --lib "$PLATFORM_JAR" \
+            --output dex_out \
+            classes.patched.jar
+
+          ls -lh dex_out/classes.dex
+
+      - name: Upload classes.dex artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: patched-dex
+          path: dex_out/classes.dex
