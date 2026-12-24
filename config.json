@@ -1,6 +1,6 @@
 {
-  "version": "2.5.0",
-  "name": "Nox Sound v2.5.0",
-  "body": "* Rebuilt the Settings screen from the ground up with cleaner layout architecture.\r\n* Applied a more cohesive design language across key areas of the app.\r\n* Fixed the Home screen Next button failing to advance to the next track.\r\n* Redesigned and fixed dialogs for clearer hierarchy and interaction.\r\n* Faster, more responsive update checks.\r\n* The installation issue affecting some users has been fixed.\r\n* Enhanced functional stability\r\n",
-  "published_at": "2026-12-22T15:42:38Z"
+  "version": "2.5.1",
+  "name": "Nox Sound v2.5.1",
+  "body": "* Overhauled the audio service by migrating to the latest Media3 release to reduce playback errors and glitches.\r\n* Added 160 kbps audio support for clearer sound.\r\n* Improved song download speeds.\r\n* Enhanced stability during extended listening sessions.\r\n",
+  "published_at": "2026-12-24T11:16:26Z"
 }
