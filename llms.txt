@@ -5,7 +5,7 @@
 
 
 ## App Details
-- **Latest Version**: v2.0.0
+- **Latest Version**: v2.5.1
 - **Platform**: Android (APK)
 - **Developer**: Hance PDv
 - **License**: GPL-3.0
