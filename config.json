@@ -1,6 +1,6 @@
 {
-  "version": "2.5.2",
-  "name": "Nox Sound v2.5.2",
+  "version": "2.5.5",
+  "name": "Nox Sound v2.5.5",
   "body": "* Fixed an issue causing the app to stop unexpectedly on some devices.\r\n* Fixed an issue where some notification buttons disappeared on certain devices.\r\n* Updated the audio extraction library to a newer version.\r\n* Bug fixes and improvements.\r\n",
   "published_at": "2026-12-27T13:31:24Z"
 }
