@@ -1,6 +1,6 @@
 {
-  "version": "2.5.5",
-  "name": "Nox Sound v2.5.5",
-  "body": "* Fixed an issue causing the app to stop unexpectedly on some devices.\r\n* Fixed an issue where some notification buttons disappeared on certain devices.\r\n* Updated the audio extraction library to a newer version.\r\n* Bug fixes and improvements.\r\n",
-  "published_at": "2026-12-27T13:31:24Z"
+  "version": "2.7.0",
+  "name": "Nox Sound v2.7.0",
+  "body": "What's New :\r\n* Added a General section in Settings with expanded customization options.\r\n* Added a Seasonal Events system — stay tuned for them each season, and disable them anytime.\r\n* Replaced Settings dialogs with stacked sub-pages for a cleaner layout and smoother navigation.\r\n* Added an audio-reactive seekbar that pulses with the audio in both modes.\r\n\r\nFixes :\r\n* Fixed back button behavior in the full player.\r\n* Resolved an issue where certain tracks failed to play when using a custom audio quality, and expanded audio format support.\r\n* Fixed stuttering and flickering on the Home screen on low-end devices.",
+  "published_at": "2026-12-30T19:45:49Z"
 }
