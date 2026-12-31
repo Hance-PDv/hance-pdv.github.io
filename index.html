@@ -720,7 +720,7 @@
     let hasRenderedInitial = false;
 
     // Automatic Seasonal Theme:
-    // - Jan 1 to Jan 14: New Year 2027 (with fireworks)
+    // - Dec 25 to Jan 14: New Year 2027 (with fireworks)
     // - Jan 15 to Mar 31: Winter Edition (snowflakes)
     // - Rest of the year: Default dark theme
     function getActiveSeason() {
@@ -728,7 +728,7 @@
         const month = now.getMonth() + 1; // 1..12
         const day = now.getDate();
 
-        if (month === 1 && day <= 14) {
+        if ((month === 12 && day >= 25) || (month === 1 && day <= 14)) {
             return 'newyear';
         }
         if ((month === 1 && day > 14) || month === 2 || month === 3) {
